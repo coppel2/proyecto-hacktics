@@ -1,0 +1,4 @@
+profesor,area,materia,aula,edificio,tipo_actividad,dia_semana,hora_inicio,hora_fin
+Ana Pérez,Matemáticas,Álgebra,A101,Edificio Central,CLASE,1,09:00,10:30
+Luis Gómez,Computación,Estructuras de Datos,B202,Edificio Norte,ASESORIA,2,11:00,12:00
+Carla Ruiz,Física,Mecánica,C303,Edificio Sur,CLASE,3,08:00,09:30
